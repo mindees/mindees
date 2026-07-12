@@ -50,7 +50,7 @@
     "lefthook": "2.1.9",
     "tsdown": "0.22.1",
     "turbo": "2.9.16",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vitest": "4.1.7"
   }
 }
